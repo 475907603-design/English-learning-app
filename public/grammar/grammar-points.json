@@ -1,0 +1,503 @@
+[
+  {
+    "id": "tenses-present-simple",
+    "title": "一般现在时 (Simple Present Tense)",
+    "level": "A1",
+    "category": "时态",
+    "description": "表示经常性、习惯性的动作，或客观事实、普遍真理",
+    "rule": "主语 + 动词原形（第三人称单数加 -s/-es）",
+    "structure": {
+      "positive": "Subject + V(base)/V(s/es)",
+      "negative": "Subject + do/does + not + V(base)",
+      "question": "Do/Does + Subject + V(base)?"
+    },
+    "examples": [
+      { "sentence": "I study English every day.", "translation": "我每天学习英语。", "type": "positive" },
+      { "sentence": "She works in a hospital.", "translation": "她在医院工作。", "type": "positive" },
+      { "sentence": "They don't like coffee.", "translation": "他们不喜欢咖啡。", "type": "negative" },
+      { "sentence": "Does he speak French?", "translation": "他说法语吗？", "type": "question" },
+      { "sentence": "The sun rises in the east.", "translation": "太阳从东方升起。", "type": "fact" },
+      { "sentence": "Water boils at 100°C.", "translation": "水在100°C沸腾。", "type": "fact" }
+    ],
+    "keywords": ["always", "usually", "often", "sometimes", "never", "every day", "every week"],
+    "tips": [
+      "第三人称单数（he/she/it）动词要加 -s 或 -es",
+      "否定句和疑问句使用 do/does 作为助动词",
+      "表示客观事实时也用一般现在时"
+    ],
+    "commonErrors": [
+      { "error": "She go to school.", "correct": "She goes to school.", "explanation": "第三人称单数动词要加 -es" },
+      { "error": "He don't like it.", "correct": "He doesn't like it.", "explanation": "第三人称单数否定用 doesn't" }
+    ],
+    "exercises": [
+      { "question": "She ___ (go) to work by bus every day.", "answer": "goes", "explanation": "第三人称单数，go 变为 goes" },
+      { "question": "They ___ (not/like) spicy food.", "answer": "don't like", "explanation": "否定句用 don't + 动词原形" },
+      { "question": "___ he ___ (play) tennis on weekends?", "answer": "Does, play", "explanation": "疑问句用 Does + 主语 + 动词原形" }
+    ]
+  },
+  {
+    "id": "tenses-present-continuous",
+    "title": "现在进行时 (Present Continuous Tense)",
+    "level": "A1",
+    "category": "时态",
+    "description": "表示正在进行的动作，或现阶段正在发生的事情",
+    "rule": "主语 + am/is/are + 动词-ing",
+    "structure": {
+      "positive": "Subject + am/is/are + V-ing",
+      "negative": "Subject + am/is/are + not + V-ing",
+      "question": "Am/Is/Are + Subject + V-ing?"
+    },
+    "examples": [
+      { "sentence": "I am studying English right now.", "translation": "我正在学习英语。", "type": "positive" },
+      { "sentence": "She is cooking dinner.", "translation": "她正在做晚饭。", "type": "positive" },
+      { "sentence": "They aren't watching TV.", "translation": "他们没有在看电视。", "type": "negative" },
+      { "sentence": "Are you listening to me?", "translation": "你在听我说话吗？", "type": "question" },
+      { "sentence": "He is working on a new project this month.", "translation": "这个月他在做一个新项目。", "type": "current" }
+    ],
+    "keywords": ["now", "right now", "at the moment", "currently", "look!", "listen!"],
+    "tips": [
+      "表示说话时正在进行的动作",
+      "也可以表示现阶段正在进行的事情",
+      "注意动词-ing 的变化规则"
+    ],
+    "commonErrors": [
+      { "error": "I am study English.", "correct": "I am studying English.", "explanation": "进行时要用动词-ing 形式" },
+      { "error": "She is cook dinner.", "correct": "She is cooking dinner.", "explanation": "be动词后要用 V-ing 形式" }
+    ],
+    "exercises": [
+      { "question": "Look! The children ___ (play) in the park.", "answer": "are playing", "explanation": "Look! 表示正在发生，用现在进行时" },
+      { "question": "I ___ (read) a book at the moment.", "answer": "am reading", "explanation": "at the moment 表示现在进行" },
+      { "question": "___ she ___ (sleep) now?", "answer": "Is, sleeping", "explanation": "疑问句用 Is + 主语 + V-ing" }
+    ]
+  },
+  {
+    "id": "tenses-past-simple",
+    "title": "一般过去时 (Simple Past Tense)",
+    "level": "A1",
+    "category": "时态",
+    "description": "表示过去某个时间发生的动作或存在的状态",
+    "rule": "主语 + 动词过去式",
+    "structure": {
+      "positive": "Subject + V-ed/V(past)",
+      "negative": "Subject + did + not + V(base)",
+      "question": "Did + Subject + V(base)?"
+    },
+    "examples": [
+      { "sentence": "I visited Paris last year.", "translation": "我去年参观了巴黎。", "type": "positive" },
+      { "sentence": "She studied hard for the exam.", "translation": "她为考试努力学习。", "type": "positive" },
+      { "sentence": "They didn't go to the party.", "translation": "他们没有去派对。", "type": "negative" },
+      { "sentence": "Did you see the movie yesterday?", "translation": "你昨天看电影了吗？", "type": "question" },
+      { "sentence": "He was a teacher in 2010.", "translation": "他在2010年是一名教师。", "type": "state" }
+    ],
+    "keywords": ["yesterday", "last week", "last year", "ago", "in 2010", "when I was young"],
+    "tips": [
+      "规则动词加 -ed 构成过去式",
+      "不规则动词需要记忆其过去式形式",
+      "否定句和疑问句使用 did"
+    ],
+    "commonErrors": [
+      { "error": "I goed to school yesterday.", "correct": "I went to school yesterday.", "explanation": "go 的不规则过去式是 went" },
+      { "error": "She didn't went to work.", "correct": "She didn't go to work.", "explanation": "didn't 后要用动词原形" }
+    ],
+    "exercises": [
+      { "question": "I ___ (visit) my grandparents last weekend.", "answer": "visited", "explanation": "last weekend 表示过去，用过去式" },
+      { "question": "They ___ (not/come) to the meeting.", "answer": "didn't come", "explanation": "否定句用 didn't + 动词原形" },
+      { "question": "___ you ___ (finish) your homework?", "answer": "Did, finish", "explanation": "疑问句用 Did + 主语 + 动词原形" }
+    ]
+  },
+  {
+    "id": "tenses-present-perfect",
+    "title": "现在完成时 (Present Perfect Tense)",
+    "level": "A2",
+    "category": "时态",
+    "description": "表示过去发生的动作对现在造成的影响，或从过去持续到现在的动作",
+    "rule": "主语 + have/has + 过去分词",
+    "structure": {
+      "positive": "Subject + have/has + V(pp)",
+      "negative": "Subject + have/has + not + V(pp)",
+      "question": "Have/Has + Subject + V(pp)?"
+    },
+    "examples": [
+      { "sentence": "I have visited Japan twice.", "translation": "我去过日本两次。", "type": "experience" },
+      { "sentence": "She has lived here for 5 years.", "translation": "她在这里住了5年了。", "type": "duration" },
+      { "sentence": "They haven't finished the project yet.", "translation": "他们还没有完成项目。", "type": "negative" },
+      { "sentence": "Have you ever been to London?", "translation": "你去过伦敦吗？", "type": "question" },
+      { "sentence": "He has just arrived.", "translation": "他刚到。", "type": "recent" }
+    ],
+    "keywords": ["already", "yet", "ever", "never", "just", "since", "for", "recently"],
+    "tips": [
+      "have/has + 过去分词（过去分词需要记忆）",
+      "表示过去的经历或经验",
+      "since 后接时间点，for 后接时间段"
+    ],
+    "commonErrors": [
+      { "error": "I have go to Japan.", "correct": "I have been to Japan.", "explanation": "have 后用过去分词 been" },
+      { "error": "She has lived here since 5 years.", "correct": "She has lived here for 5 years.", "explanation": "时间段用 for，时间点用 since" }
+    ],
+    "exercises": [
+      { "question": "I ___ (never/see) a whale before.", "answer": "have never seen", "explanation": "never 表示经历，用现在完成时" },
+      { "question": "She ___ (work) here since 2018.", "answer": "has worked", "explanation": "since + 时间点，用现在完成时" },
+      { "question": "___ you ___ (finish) your homework yet?", "answer": "Have, finished", "explanation": "yet 用于现在完成时的疑问句" }
+    ]
+  },
+  {
+    "id": "conditionals-zero",
+    "title": "零条件句 (Zero Conditional)",
+    "level": "A2",
+    "category": "条件句",
+    "description": "表示普遍真理、科学事实或必然结果",
+    "rule": "If + 一般现在时, 一般现在时",
+    "structure": {
+      "positive": "If + Subject + V(present), Subject + V(present)",
+      "negative": "If + Subject + do/does + not + V, Subject + do/does + not + V"
+    },
+    "examples": [
+      { "sentence": "If you heat water to 100°C, it boils.", "translation": "如果你把水加热到100°C，它会沸腾。", "type": "fact" },
+      { "sentence": "If it rains, the ground gets wet.", "translation": "如果下雨，地面就会变湿。", "type": "fact" },
+      { "sentence": "If you don't eat, you get hungry.", "translation": "如果你不吃东西，你会饿。", "type": "fact" }
+    ],
+    "keywords": ["if", "when", "whenever"],
+    "tips": [
+      "表示必然发生的因果关系",
+      "两个分句都用一般现在时",
+      "if 和 when 可以互换使用"
+    ],
+    "commonErrors": [
+      { "error": "If you will heat water, it boils.", "correct": "If you heat water, it boils.", "explanation": "条件句不用 will" }
+    ],
+    "exercises": [
+      { "question": "If you ___ (mix) red and blue, you ___ (get) purple.", "answer": "mix, get", "explanation": "零条件句两个分句都用一般现在时" }
+    ]
+  },
+  {
+    "id": "conditionals-first",
+    "title": "第一条件句 (First Conditional)",
+    "level": "B1",
+    "category": "条件句",
+    "description": "表示将来可能发生的真实情况及其可能的结果",
+    "rule": "If + 一般现在时, will + 动词原形",
+    "structure": {
+      "positive": "If + Subject + V(present), Subject + will + V(base)",
+      "negative": "If + Subject + do/does + not + V, Subject + will + not + V"
+    },
+    "examples": [
+      { "sentence": "If it rains tomorrow, I will stay home.", "translation": "如果明天下雨，我会待在家里。", "type": "positive" },
+      { "sentence": "If you study hard, you will pass the exam.", "translation": "如果你努力学习，你会通过考试。", "type": "positive" },
+      { "sentence": "If she doesn't hurry, she will miss the bus.", "translation": "如果她不快点，她会错过公交车。", "type": "negative" }
+    ],
+    "keywords": ["if", "when", "unless", "as long as", "provided that"],
+    "tips": [
+      "条件句用一般现在时，主句用 will",
+      "表示真实可能发生的情况",
+      "unless = if not"
+    ],
+    "commonErrors": [
+      { "error": "If it will rain, I will stay home.", "correct": "If it rains, I will stay home.", "explanation": "if 引导的条件句不用 will" },
+      { "error": "If you will study, you pass.", "correct": "If you study, you will pass.", "explanation": "条件句用现在时，主句用 will" }
+    ],
+    "exercises": [
+      { "question": "If she ___ (study) hard, she ___ (pass) the test.", "answer": "studies, will pass", "explanation": "条件句用一般现在时，主句用 will" },
+      { "question": "If it ___ (not/rain), we ___ (go) hiking.", "answer": "doesn't rain, will go", "explanation": "否定条件句用 doesn't + 动词原形" }
+    ]
+  },
+  {
+    "id": "conditionals-second",
+    "title": "第二条件句 (Second Conditional)",
+    "level": "B1",
+    "category": "条件句",
+    "description": "表示与现在事实相反的假设或不太可能发生的情况",
+    "rule": "If + 一般过去时, would + 动词原形",
+    "structure": {
+      "positive": "If + Subject + V(past), Subject + would + V(base)",
+      "negative": "If + Subject + did + not + V, Subject + would + not + V"
+    },
+    "examples": [
+      { "sentence": "If I were rich, I would travel the world.", "translation": "如果我有钱，我会环游世界。（事实：我没钱）", "type": "unreal" },
+      { "sentence": "If she had more time, she would learn piano.", "translation": "如果她有更多时间，她会学钢琴。（事实：她没时间）", "type": "unreal" },
+      { "sentence": "If I were you, I would apologize.", "translation": "如果我是你，我会道歉。", "type": "advice" }
+    ],
+    "keywords": ["if", "would", "could", "might"],
+    "tips": [
+      "表示与现在事实相反的假设",
+      "If I were... 是固定用法（虚拟语气）",
+      "主句用 would/could/might + 动词原形"
+    ],
+    "commonErrors": [
+      { "error": "If I was rich, I would travel.", "correct": "If I were rich, I would travel.", "explanation": "虚拟语气中 be 动词用 were" },
+      { "error": "If I would have money, I would travel.", "correct": "If I had money, I would travel.", "explanation": "条件句不用 would，用过去式" }
+    ],
+    "exercises": [
+      { "question": "If I ___ (have) a car, I ___ (drive) to work.", "answer": "had, would drive", "explanation": "与现在事实相反，条件句用过去式，主句用 would" },
+      { "question": "If she ___ (be) taller, she ___ (play) basketball.", "answer": "were, would play", "explanation": "虚拟语气 be 用 were" }
+    ]
+  },
+  {
+    "id": "passive-voice",
+    "title": "被动语态 (Passive Voice)",
+    "level": "B1",
+    "category": "语态",
+    "description": "当动作的接受者比执行者更重要，或不知道执行者时使用",
+    "rule": "主语 + be + 过去分词 (+ by 执行者)",
+    "structure": {
+      "present": "Subject + am/is/are + V(pp)",
+      "past": "Subject + was/were + V(pp)",
+      "future": "Subject + will be + V(pp)",
+      "perfect": "Subject + have/has been + V(pp)"
+    },
+    "examples": [
+      { "sentence": "The book was written by Hemingway.", "translation": "这本书是海明威写的。", "type": "past" },
+      { "sentence": "English is spoken worldwide.", "translation": "英语在全世界被使用。", "type": "present" },
+      { "sentence": "The project will be completed next month.", "translation": "项目将在下个月完成。", "type": "future" },
+      { "sentence": "The cake has been eaten.", "translation": "蛋糕已经被吃了。", "type": "perfect" }
+    ],
+    "keywords": ["by", "is done", "was made", "will be completed"],
+    "tips": [
+      "被动语态强调动作的接受者",
+      "be 动词的时态决定被动语态的时态",
+      "不知道或不需要知道执行者时省略 by"
+    ],
+    "commonErrors": [
+      { "error": "The book wrote by Hemingway.", "correct": "The book was written by Hemingway.", "explanation": "被动语态需要 be + 过去分词" },
+      { "error": "English speaks worldwide.", "correct": "English is spoken worldwide.", "explanation": "英语是被说，不是主动说" }
+    ],
+    "exercises": [
+      { "question": "The cake ___ (bake) by my mother.", "answer": "was baked", "explanation": "过去时的被动语态：was/were + 过去分词" },
+      { "question": "A new bridge ___ (build) next year.", "answer": "will be built", "explanation": "将来时的被动语态：will be + 过去分词" }
+    ]
+  },
+  {
+    "id": "relative-clauses",
+    "title": "定语从句 (Relative Clauses)",
+    "level": "B1",
+    "category": "从句",
+    "description": "用来修饰名词或代词的从句",
+    "rule": "先行词 + 关系代词/关系副词 + 从句",
+    "structure": {
+      "person": "who/whom/that/whose + clause",
+      "thing": "which/that + clause",
+      "place": "where + clause",
+      "time": "when + clause",
+      "reason": "why + clause"
+    },
+    "examples": [
+      { "sentence": "The man who lives next door is a doctor.", "translation": "住在隔壁的那个人是医生。", "type": "person" },
+      { "sentence": "The book that I borrowed is very interesting.", "translation": "我借的那本书很有趣。", "type": "thing" },
+      { "sentence": "The city where I was born is beautiful.", "translation": "我出生的城市很美丽。", "type": "place" },
+      { "sentence": "I remember the day when we first met.", "translation": "我记得我们第一次见面的那天。", "type": "time" }
+    ],
+    "keywords": ["who", "which", "that", "where", "when", "whose", "whom"],
+    "tips": [
+      "who 指人，which 指物，that 可指人或物",
+      "where 指地点，when 指时间",
+      "whose 表示所属关系"
+    ],
+    "commonErrors": [
+      { "error": "The man which lives next door...", "correct": "The man who lives next door...", "explanation": "指人用 who，不用 which" },
+      { "error": "The city who I was born in...", "correct": "The city where I was born...", "explanation": "指地点用 where" }
+    ],
+    "exercises": [
+      { "question": "The girl ___ lives next to me is my friend.", "answer": "who/that", "explanation": "指人作主语用 who 或 that" },
+      { "question": "This is the house ___ I grew up.", "answer": "where", "explanation": "指地点用 where" }
+    ]
+  },
+  {
+    "id": "modal-verbs",
+    "title": "情态动词 (Modal Verbs)",
+    "level": "A2",
+    "category": "动词",
+    "description": "表达能力、许可、义务、建议等语气",
+    "rule": "主语 + 情态动词 + 动词原形",
+    "structure": {
+      "ability": "can/could + V(base)",
+      "permission": "may/can + V(base)",
+      "obligation": "must/have to + V(base)",
+      "advice": "should/ought to + V(base)",
+      "possibility": "might/may/could + V(base)"
+    },
+    "examples": [
+      { "sentence": "I can speak three languages.", "translation": "我会说三种语言。（能力）", "type": "ability" },
+      { "sentence": "You must wear a seatbelt.", "translation": "你必须系安全带。（义务）", "type": "obligation" },
+      { "sentence": "You should see a doctor.", "translation": "你应该去看医生。（建议）", "type": "advice" },
+      { "sentence": "It might rain tomorrow.", "translation": "明天可能会下雨。（可能性）", "type": "possibility" },
+      { "sentence": "May I use your phone?", "translation": "我可以用你的电话吗？（请求许可）", "type": "permission" }
+    ],
+    "keywords": ["can", "could", "may", "might", "must", "should", "will", "would"],
+    "tips": [
+      "情态动词后直接用动词原形",
+      "否定形式：情态动词 + not",
+      "不同的情态动词表达不同的语气"
+    ],
+    "commonErrors": [
+      { "error": "I can to swim.", "correct": "I can swim.", "explanation": "情态动词后直接用动词原形，不用 to" },
+      { "error": "He musts go.", "correct": "He must go.", "explanation": "情态动词没有第三人称变化" }
+    ],
+    "exercises": [
+      { "question": "You ___ (should/must) drive carefully.", "answer": "should", "explanation": "建议用 should，must 表示强制义务" },
+      { "question": "She ___ (can/should) play the piano very well.", "answer": "can", "explanation": "表达能力用 can" }
+    ]
+  },
+  {
+    "id": "reported-speech",
+    "title": "间接引语 (Reported Speech)",
+    "level": "B1",
+    "category": "句型",
+    "description": "转述别人说过的话，时态需要后退一步",
+    "rule": "主语 + said/told + (that) + 从句（时态后退）",
+    "structure": {
+      "present_to_past": "Present → Past",
+      "past_to_past_perfect": "Past → Past Perfect",
+      "will_to_would": "Will → Would",
+      "can_to_could": "Can → Could"
+    },
+    "examples": [
+      { "sentence": "He said, 'I am tired.' → He said that he was tired.", "translation": "他说他累了。", "type": "present_to_past" },
+      { "sentence": "'I will call you.' → She said that she would call me.", "translation": "她说她会给我打电话。", "type": "will_to_would" },
+      { "sentence": "'I can swim.' → He said that he could swim.", "translation": "他说他会游泳。", "type": "can_to_could" }
+    ],
+    "keywords": ["said", "told", "asked", "explained", "mentioned"],
+    "tips": [
+      "直接引语变间接引语，时态后退一步",
+      "第一人称变为第三人称",
+      "时间状语也要变化（now→then, today→that day）"
+    ],
+    "commonErrors": [
+      { "error": "He said that he is tired.", "correct": "He said that he was tired.", "explanation": "主句是过去时，从句也要后退" },
+      { "error": "She told that she would come.", "correct": "She told me that she would come.", "explanation": "tell 后需要接宾语（人）" }
+    ],
+    "exercises": [
+      { "question": "'I like coffee.' → He said that he ___ coffee.", "answer": "liked", "explanation": "一般现在时变为一般过去时" },
+      { "question": "'I will help you.' → She said she ___ me.", "answer": "would help", "explanation": "will 变为 would" }
+    ]
+  },
+  {
+    "id": "gerund-infinitive",
+    "title": "动名词与不定式 (Gerund & Infinitive)",
+    "level": "B1",
+    "category": "动词",
+    "description": "某些动词后用动名词（-ing），某些后用不定式（to do）",
+    "rule": "动词 + V-ing 或 动词 + to V",
+    "structure": {
+      "gerund_verbs": "enjoy, avoid, consider, finish, mind, practice, suggest, keep, miss, risk",
+      "infinitive_verbs": "want, hope, decide, plan, promise, refuse, offer, agree, learn, need",
+      "both": "like, love, hate, prefer, begin, start, continue"
+    },
+    "examples": [
+      { "sentence": "I enjoy reading books.", "translation": "我喜欢读书。（enjoy + V-ing）", "type": "gerund" },
+      { "sentence": "She wants to travel abroad.", "translation": "她想出国旅行。（want + to V）", "type": "infinitive" },
+      { "sentence": "He avoided answering the question.", "translation": "他避免回答问题。（avoid + V-ing）", "type": "gerund" },
+      { "sentence": "They decided to leave early.", "translation": "他们决定早点离开。（decide + to V）", "type": "infinitive" }
+    ],
+    "keywords": ["enjoy", "avoid", "want", "hope", "decide", "like", "love", "hate"],
+    "tips": [
+      "某些动词固定接 V-ing，某些固定接 to do",
+      "like/love/hate 两者都可以，意思略有不同",
+      "stop to do（停下来去做）vs stop doing（停止做）"
+    ],
+    "commonErrors": [
+      { "error": "I enjoy to read.", "correct": "I enjoy reading.", "explanation": "enjoy 后接 V-ing，不接 to do" },
+      { "error": "She wants going.", "correct": "She wants to go.", "explanation": "want 后接 to do，不接 V-ing" }
+    ],
+    "exercises": [
+      { "question": "I suggest ___ (go) to the park.", "answer": "going", "explanation": "suggest 后接 V-ing" },
+      { "question": "He promised ___ (help) me.", "answer": "to help", "explanation": "promise 后接 to do" }
+    ]
+  },
+  {
+    "id": "comparative-superlative",
+    "title": "比较级与最高级 (Comparative & Superlative)",
+    "level": "A2",
+    "category": "形容词",
+    "description": "用于比较两个或多个事物",
+    "rule": "单音节词加 -er/-est；多音节词用 more/most",
+    "structure": {
+      "comparative": "A + V + adj-er/more + adj + than + B",
+      "superlative": "A + V + the + adj-est/most + adj + (in/of)"
+    },
+    "examples": [
+      { "sentence": "She is taller than her brother.", "translation": "她比她哥哥高。", "type": "comparative" },
+      { "sentence": "This is the most interesting book I've read.", "translation": "这是我读过最有趣的书。", "type": "superlative" },
+      { "sentence": "Math is more difficult than English.", "translation": "数学比英语难。", "type": "comparative" },
+      { "sentence": "He is the best student in the class.", "translation": "他是班上最好的学生。", "type": "superlative" }
+    ],
+    "keywords": ["than", "the most", "the -est", "much", "far", "even", "a bit"],
+    "tips": [
+      "单音节词：直接加 -er/-est",
+      "多音节词：用 more/most + 原级",
+      "不规则变化：good→better→best, bad→worse→worst"
+    ],
+    "commonErrors": [
+      { "error": "She is more tall than me.", "correct": "She is taller than me.", "explanation": "单音节词用 -er，不用 more" },
+      { "error": "He is the most tall.", "correct": "He is the tallest.", "explanation": "单音节词用 -est，不用 most" }
+    ],
+    "exercises": [
+      { "question": "This car is ___ (expensive) than that one.", "answer": "more expensive", "explanation": "多音节词比较级用 more" },
+      { "question": "She is the ___ (good) singer in the team.", "answer": "best", "explanation": "good 的最高级是 best" }
+    ]
+  },
+  {
+    "id": "articles",
+    "title": "冠词 (Articles: a/an/the)",
+    "level": "A1",
+    "category": "限定词",
+    "description": "用于限定名词，分为不定冠词（a/an）和定冠词（the）",
+    "rule": "a + 辅音音素开头的词；an + 元音音素开头的词；the 用于特指",
+    "structure": {
+      "indefinite": "a/an + 单数可数名词（首次提及）",
+      "definite": "the + 名词（双方都知道的/唯一的/前文提到的）",
+      "zero": "零冠词（复数/不可数名词泛指）"
+    },
+    "examples": [
+      { "sentence": "I saw a cat in the garden.", "translation": "我在花园里看到一只猫。（首次提及用 a）", "type": "indefinite" },
+      { "sentence": "The cat was very cute.", "translation": "那只猫很可爱。（前文提过用 the）", "type": "definite" },
+      { "sentence": "She is an engineer.", "translation": "她是一名工程师。（元音音素开头用 an）", "type": "indefinite" },
+      { "sentence": "The sun rises in the east.", "translation": "太阳从东方升起。（独一无二用 the）", "type": "definite" }
+    ],
+    "keywords": ["a", "an", "the", "one", "any"],
+    "tips": [
+      "a 用于辅音音素前，an 用于元音音素前",
+      "the 用于特指或双方都知道的事物",
+      "泛指复数或不可数名词时不用冠词"
+    ],
+    "commonErrors": [
+      { "error": "I have a apple.", "correct": "I have an apple.", "explanation": "apple 以元音音素开头，用 an" },
+      { "error": "The dogs are animals.", "correct": "Dogs are animals.", "explanation": "泛指不用 the" }
+    ],
+    "exercises": [
+      { "question": "I saw ___ elephant at ___ zoo.", "answer": "an, the", "explanation": "elephant 用 an（元音音素），zoo 用 the（特指）" },
+      { "question": "___ sun is ___ star.", "answer": "The, a", "explanation": "sun 独一无二用 the，star 泛指用 a" }
+    ]
+  },
+  {
+    "id": "prepositions-time",
+    "title": "时间介词 (Prepositions of Time: at/in/on)",
+    "level": "A1",
+    "category": "介词",
+    "description": "at 用于具体时间点，in 用于较长时期，on 用于具体某天",
+    "rule": "at + 具体时刻；in + 月/年/季节/时期；on + 具体某天",
+    "structure": {
+      "at": "at + 时间点（at 8 o'clock, at noon, at night）",
+      "in": "in + 月/年/季节（in January, in 2024, in summer）",
+      "on": "on + 具体日期/星期（on Monday, on May 1st）"
+    },
+    "examples": [
+      { "sentence": "I wake up at 7 AM every day.", "translation": "我每天7点起床。", "type": "at" },
+      { "sentence": "She was born in 1990.", "translation": "她出生于1990年。", "type": "in" },
+      { "sentence": "We have a meeting on Friday.", "translation": "我们周五开会。", "type": "on" },
+      { "sentence": "I like to read in the evening.", "translation": "我喜欢在晚上看书。", "type": "in" }
+    ],
+    "keywords": ["at", "in", "on", "during", "for", "since", "by", "until"],
+    "tips": [
+      "at 用于具体时刻（at 3:00, at midnight）",
+      "in 用于月份、年份、季节、世纪",
+      "on 用于星期、具体日期"
+    ],
+    "commonErrors": [
+      { "error": "I was born on 1990.", "correct": "I was born in 1990.", "explanation": "年份用 in，不用 on" },
+      { "error": "See you in Monday.", "correct": "See you on Monday.", "explanation": "星期用 on，不用 in" }
+    ],
+    "exercises": [
+      { "question": "The party is ___ Saturday ___ 8 PM.", "answer": "on, at", "explanation": "星期用 on，具体时刻用 at" },
+      { "question": "She will arrive ___ March ___ 2024.", "answer": "in, in", "explanation": "月份和年份都用 in" }
+    ]
+  }
+]

@@ -1,0 +1,406 @@
+[
+  {
+    "id": "vowels-short",
+    "title": "短元音 (Short Vowels)",
+    "level": "A1",
+    "category": "音标",
+    "description": "英语中有 5 个短元音，发音短促有力",
+    "sounds": [
+      {
+        "symbol": "/æ/",
+        "example": "cat",
+        "word": "cat",
+        "description": "嘴巴张大，舌尖抵下齿，像发'啊'但更短",
+        "words": ["cat", "bat", "hat", "mat", "fat", "sat"],
+        "sentence": "The cat sat on the mat."
+      },
+      {
+        "symbol": "/e/",
+        "example": "bed",
+        "word": "bed",
+        "description": "嘴巴微张，舌尖抵下齿，像发'诶'",
+        "words": ["bed", "red", "pen", "ten", "leg", "egg"],
+        "sentence": "The red pen is on the bed."
+      },
+      {
+        "symbol": "/ɪ/",
+        "example": "sit",
+        "word": "sit",
+        "description": "嘴巴微微张开，舌尖抵下齿，短促的'i'",
+        "words": ["sit", "hit", "bit", "pin", "win", "lip"],
+        "sentence": "Sit on the big chair."
+      },
+      {
+        "symbol": "/ɒ/",
+        "example": "hot",
+        "word": "hot",
+        "description": "嘴巴张大圆唇，像发'哦'",
+        "words": ["hot", "pot", "lot", "dog", "log", "box"],
+        "sentence": "The hot dog is in the box."
+      },
+      {
+        "symbol": "/ʌ/",
+        "example": "cup",
+        "word": "cup",
+        "description": "嘴巴自然张开，像发'啊'但更短",
+        "words": ["cup", "bus", "run", "sun", "fun", "cut"],
+        "sentence": "Run in the sun for fun."
+      }
+    ],
+    "tips": ["短元音发音短促", "不要拖长音", "注意区分 /ɪ/ 和 /iː/"],
+    "practice": [
+      { "type": "listen", "word": "cat", "hint": "注意 /æ/ 的发音" },
+      { "type": "listen", "word": "bed", "hint": "注意 /e/ 的发音" },
+      { "type": "listen", "word": "sit", "hint": "注意 /ɪ/ 的发音" }
+    ]
+  },
+  {
+    "id": "vowels-long",
+    "title": "长元音 (Long Vowels)",
+    "level": "A1",
+    "category": "音标",
+    "description": "长元音发音较长，需要拉长声音",
+    "sounds": [
+      {
+        "symbol": "/iː/",
+        "example": "see",
+        "word": "see",
+        "description": "嘴角向两侧伸展，像微笑，发长音'i'",
+        "words": ["see", "bee", "tree", "green", "eat", "sleep"],
+        "sentence": "I see a green tree."
+      },
+      {
+        "symbol": "/ɑː/",
+        "example": "car",
+        "word": "car",
+        "description": "嘴巴张大，发长音'啊'",
+        "words": ["car", "far", "star", "arm", "dark", "park"],
+        "sentence": "The car is in the park."
+      },
+      {
+        "symbol": "/ɔː/",
+        "example": "door",
+        "word": "door",
+        "description": "嘴唇圆起，发长音'哦'",
+        "words": ["door", "floor", "wall", "tall", "ball", "call"],
+        "sentence": "The ball is near the door."
+      },
+      {
+        "symbol": "/uː/",
+        "example": "blue",
+        "word": "blue",
+        "description": "嘴唇圆起向前突出，发长音'乌'",
+        "words": ["blue", "moon", "food", "school", "cool", "too"],
+        "sentence": "The moon is blue and cool."
+      },
+      {
+        "symbol": "/ɜː/",
+        "example": "bird",
+        "word": "bird",
+        "description": "嘴唇微圆，舌头平放，发长音'呃'",
+        "words": ["bird", "girl", "nurse", "work", "word", "turn"],
+        "sentence": "The bird is a girl's pet."
+      }
+    ],
+    "tips": ["长元音需要拉长发音", "注意与短元音的区别", "练习时注意口型"],
+    "practice": [
+      { "type": "listen", "word": "see", "hint": "拉长 /iː/" },
+      { "type": "listen", "word": "car", "hint": "拉长 /ɑː/" },
+      { "type": "listen", "word": "blue", "hint": "拉长 /uː/" }
+    ]
+  },
+  {
+    "id": "consonants-stops",
+    "title": "爆破音 (Stop Consonants)",
+    "level": "A1",
+    "category": "音标",
+    "description": "爆破音需要先阻塞气流，然后突然释放",
+    "sounds": [
+      {
+        "symbol": "/p/",
+        "example": "pen",
+        "word": "pen",
+        "description": "双唇紧闭，然后突然打开，气流冲出",
+        "words": ["pen", "pen", "apple", "cup", "top", "map"],
+        "sentence": "Put the pen on the top."
+      },
+      {
+        "symbol": "/b/",
+        "example": "book",
+        "word": "book",
+        "description": "与 /p/ 相同，但声带振动",
+        "words": ["book", "big", "bag", "bed", "boy", "blue"],
+        "sentence": "The big boy has a blue bag."
+      },
+      {
+        "symbol": "/t/",
+        "example": "top",
+        "word": "top",
+        "description": "舌尖抵上齿龈，然后突然放开",
+        "words": ["top", "tea", "cat", "hat", "sit", "get"],
+        "sentence": "Sit at the top."
+      },
+      {
+        "symbol": "/d/",
+        "example": "dog",
+        "word": "dog",
+        "description": "与 /t/ 相同，但声带振动",
+        "words": ["dog", "day", "bed", "red", "hand", "good"],
+        "sentence": "The good dog is red."
+      },
+      {
+        "symbol": "/k/",
+        "example": "cat",
+        "word": "cat",
+        "description": "舌后部抵软腭，然后突然放开",
+        "words": ["cat", "key", "back", "cake", "like", "cook"],
+        "sentence": "The cat likes the cake."
+      },
+      {
+        "symbol": "/ɡ/",
+        "example": "go",
+        "word": "go",
+        "description": "与 /k/ 相同，但声带振动",
+        "words": ["go", "get", "dog", "egg", "big", "bag"],
+        "sentence": "Go get the big bag."
+      }
+    ],
+    "tips": ["爆破音要干净利落", "清辅音不振动声带", "浊辅音振动声带"],
+    "practice": [
+      { "type": "listen", "word": "pen", "hint": "注意 /p/ 的爆破" },
+      { "type": "listen", "word": "dog", "hint": "注意 /d/ 的爆破" },
+      { "type": "listen", "word": "cat", "hint": "注意 /k/ 的爆破" }
+    ]
+  },
+  {
+    "id": "linking-words",
+    "title": "连读技巧 (Linking Sounds)",
+    "level": "B1",
+    "category": "连读",
+    "description": "英语中相邻单词的音会连接在一起发音",
+    "rules": [
+      {
+        "type": "辅音+元音",
+        "description": "前一个词以辅音结尾，后一个词以元音开头",
+        "examples": [
+          { "phrase": "not at all", "pronunciation": "no-ta-tall", "translation": "完全不" },
+          { "phrase": "pick it up", "pronunciation": "pi-ki-tup", "translation": "捡起来" },
+          { "phrase": "hold on", "pronunciation": "hol-don", "translation": "等一下" }
+        ]
+      },
+      {
+        "type": "元音+元音",
+        "description": "两个元音之间加 /j/ 或 /w/ 过渡",
+        "examples": [
+          { "phrase": "go out", "pronunciation": "go-wout", "translation": "出去" },
+          { "phrase": "see it", "pronunciation": "see-yit", "translation": "看到它" },
+          { "phrase": "do it", "pronunciation": "do-wit", "translation": "做它" }
+        ]
+      },
+      {
+        "type": "r 连读",
+        "description": "以 r/re 结尾的词后面接元音时，r 发音",
+        "examples": [
+          { "phrase": "far away", "pronunciation": "fa-ra-way", "translation": "很远" },
+          { "phrase": "here it is", "pronunciation": "hee-ri-tis", "translation": "在这里" },
+          { "phrase": "for ever", "pronunciation": "fo-re-ver", "translation": "永远" }
+        ]
+      }
+    ],
+    "tips": ["连读是自然口语的标志", "先慢练，再加速", "注意不要过度连读"],
+    "practice": [
+      { "type": "linking", "phrase": "not at all", "hint": "辅音+元音连读" },
+      { "type": "linking", "phrase": "pick it up", "hint": "注意连读节奏" },
+      { "type": "linking", "phrase": "go out", "hint": "加 /w/ 过渡" }
+    ]
+  },
+  {
+    "id": "intonation-basic",
+    "title": "基本语调 (Basic Intonation)",
+    "level": "A2",
+    "category": "语调",
+    "description": "英语中语调变化表达不同的语气和意思",
+    "patterns": [
+      {
+        "type": "升调",
+        "description": "句末音调上升，用于一般疑问句或表示不确定",
+        "examples": [
+          { "sentence": "Are you coming? ↗", "translation": "你要来吗？（升调表示疑问）" },
+          { "sentence": "Really? ↗", "translation": "真的吗？（升调表示惊讶）" },
+          { "sentence": "You like it? ↗", "translation": "你喜欢它？（升调表示确认）" }
+        ]
+      },
+      {
+        "type": "降调",
+        "description": "句末音调下降，用于陈述句或特殊疑问句",
+        "examples": [
+          { "sentence": "I'm fine. ↘", "translation": "我很好。（降调表示肯定）" },
+          { "sentence": "What's your name? ↘", "translation": "你叫什么名字？（降调表示询问）" },
+          { "sentence": "That's great! ↘", "translation": "太棒了！（降调表示感叹）" }
+        ]
+      },
+      {
+        "type": "升降调",
+        "description": "先升后降，用于列举或表示对比",
+        "examples": [
+          { "sentence": "I like apples ↗, but not oranges. ↘", "translation": "我喜欢苹果，但不喜欢橘子。" },
+          { "sentence": "First ↗, we eat. Then ↘, we play.", "translation": "首先我们吃饭，然后我们玩。" }
+        ]
+      }
+    ],
+    "tips": ["语调比单词更重要", "注意听母语者的语调", "多模仿，少分析"],
+    "practice": [
+      { "type": "intonation", "sentence": "Are you ready? ↗", "hint": "一般疑问句用升调" },
+      { "type": "intonation", "sentence": "I'm ready. ↘", "hint": "陈述句用降调" },
+      { "type": "intonation", "sentence": "First ↗, listen. Then ↘, speak.", "hint": "列举用升降调" }
+    ]
+  },
+  {
+    "id": "stress-patterns",
+    "title": "重音模式 (Stress Patterns)",
+    "level": "B1",
+    "category": "重音",
+    "description": "英语单词和句子中有特定的重音模式",
+    "patterns": [
+      {
+        "type": "单词重音",
+        "description": "多音节词中有一个音节发音更重",
+        "examples": [
+          { "word": "PHO-to-graph", "stress": "第一音节", "translation": "照片" },
+          { "word": "pho-TO-gra-pher", "stress": "第二音节", "translation": "摄影师" },
+          { "word": "pho-to-GRA-phic", "stress": "第三音节", "translation": "摄影的" }
+        ]
+      },
+      {
+        "type": "句子重音",
+        "description": "句子中重要单词发音更重，功能词通常弱读",
+        "examples": [
+          { "sentence": "I WANT to GO to the STORE.", "translation": "我想去商店。（重读实词）" },
+          { "sentence": "SHE is the TEACHer.", "translation": "她是老师。（重读关键词）" }
+        ]
+      },
+      {
+        "type": "对比重音",
+        "description": "为了强调或对比，重音位置可以改变",
+        "examples": [
+          { "sentence": "I said BLUE, not RED.", "translation": "我说的是蓝色，不是红色。" },
+          { "sentence": "SHE told me, not HIM.", "translation": "是她告诉我的，不是他。" }
+        ]
+      }
+    ],
+    "tips": ["重音改变意思", "实词重读，功能词弱读", "注意听重音位置"],
+    "practice": [
+      { "type": "stress", "word": "PHOtograph", "hint": "重音在第一个音节" },
+      { "type": "stress", "sentence": "I WANT to GO.", "hint": "重读动词和代词" },
+      { "type": "stress", "sentence": "BLUE, not RED.", "hint": "对比重音" }
+    ]
+  },
+  {
+    "id": "weak-forms",
+    "title": "弱读形式 (Weak Forms)",
+    "level": "B1",
+    "category": "语音",
+    "description": "英语中许多常用词在句子中会弱读",
+    "weakWords": [
+      {
+        "word": "to",
+        "strong": "/tuː/",
+        "weak": "/tə/",
+        "example": "I went to school → I went tə school"
+      },
+      {
+        "word": "for",
+        "strong": "/fɔːr/",
+        "weak": "/fər/",
+        "example": "This is for you → This is fər you"
+      },
+      {
+        "word": "and",
+        "strong": "/ænd/",
+        "weak": "/ənd/ 或 /ən/",
+        "example": "Fish and chips → Fish ən chips"
+      },
+      {
+        "word": "can",
+        "strong": "/kæn/",
+        "weak": "/kən/",
+        "example": "I can do it → I kən do it"
+      },
+      {
+        "word": "was",
+        "strong": "/wɒz/",
+        "weak": "/wəz/",
+        "example": "It was great → It wəz great"
+      }
+    ],
+    "tips": ["弱读是自然口语的关键", "功能词通常弱读", "实词保持强读"],
+    "practice": [
+      { "type": "weak", "sentence": "I went to school.", "hint": "to 弱读为 /tə/" },
+      { "type": "weak", "sentence": "Fish and chips.", "hint": "and 弱读为 /ən/" },
+      { "type": "weak", "sentence": "I can do it.", "hint": "can 弱读为 /kən/" }
+    ]
+  },
+  {
+    "id": "common-phrase-pronunciation",
+    "title": "常用短语发音 (Common Phrase Pronunciation)",
+    "level": "A2",
+    "category": "短语",
+    "description": "日常口语中常用短语的特殊发音方式",
+    "phrases": [
+      {
+        "phrase": "How are you?",
+        "natural": "How-ya?",
+        "translation": "你好吗？",
+        "note": "are you 经常连读为 'ya'"
+      },
+      {
+        "phrase": "What do you do?",
+        "natural": "Whaddaya do?",
+        "translation": "你是做什么的？",
+        "note": "what do you 经常连读为 'whaddaya'"
+      },
+      {
+        "phrase": "I don't know",
+        "natural": "I dunno",
+        "translation": "我不知道",
+        "note": "don't know 经常简化为 'dunno'"
+      },
+      {
+        "phrase": "Let me",
+        "natural": "Lemme",
+        "translation": "让我",
+        "note": "let me 经常连读为 'lemme'"
+      },
+      {
+        "phrase": "Give me",
+        "natural": "Gimme",
+        "translation": "给我",
+        "note": "give me 经常连读为 'gimme'"
+      },
+      {
+        "phrase": "Want to",
+        "natural": "Wanna",
+        "translation": "想要",
+        "note": "want to 经常连读为 'wanna'"
+      },
+      {
+        "phrase": "Going to",
+        "natural": "Gonna",
+        "translation": "将要",
+        "note": "going to 经常连读为 'gonna'"
+      },
+      {
+        "phrase": "Kind of",
+        "natural": "Kinda",
+        "translation": "有点",
+        "note": "kind of 经常连读为 'kinda'"
+      }
+    ],
+    "tips": ["这些是口语中的自然发音", "正式场合避免使用", "先理解再模仿"],
+    "practice": [
+      { "type": "phrase", "phrase": "How are you?", "hint": "注意连读" },
+      { "type": "phrase", "phrase": "I don't know", "hint": "自然简化" },
+      { "type": "phrase", "phrase": "Want to", "hint": "wanna" }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: #e5e7eb;
+  }
+  
+  body {
+    @apply bg-bg-primary text-text-primary antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    @apply bg-accent-light text-accent-primary;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center font-medium rounded-md transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-accent-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent-primary text-white hover:bg-accent-hover px-4 py-2 text-body;
+  }
+
+  .btn-secondary {
+    @apply btn bg-bg-secondary text-text-primary hover:bg-bg-tertiary px-4 py-2 text-body;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-text-secondary hover:bg-bg-secondary hover:text-text-primary px-4 py-2 text-body;
+  }
+
+  .card {
+    @apply bg-bg-primary rounded-lg border border-border shadow-sm;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 bg-bg-primary border border-border rounded-md text-text-primary placeholder:text-text-tertiary focus:outline-none focus:ring-2 focus:ring-accent-primary focus:border-transparent transition-all;
+  }
+
+  .heading-display {
+    @apply text-display font-bold text-text-primary;
+  }
+
+  .heading-title {
+    @apply text-title font-semibold text-text-primary;
+  }
+
+  .body-text {
+    @apply text-body text-text-secondary leading-relaxed;
+  }
+
+  .caption {
+    @apply text-caption text-text-tertiary;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
